@@ -1,4 +1,4 @@
-﻿# 🔄 Content Automation Pipeline
+# 🔄 Content Automation Pipeline
 
 End-to-end automation system for content creation, processing, and multi-platform distribution. Handles the full lifecycle from raw media to published content across multiple platforms — fully automated.
 

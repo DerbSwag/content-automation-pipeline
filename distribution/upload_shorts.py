@@ -8,17 +8,16 @@ Usage:
     python3 upload_shorts.py --clip "Deadline_Mode_A_clip.mp4"  # upload clip เดียว
 """
 
-import os
-import sys
-import json
 import argparse
+import json
+import sys
 import time
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
-from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 

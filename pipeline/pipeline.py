@@ -15,11 +15,10 @@ Requirements:
 """
 
 import argparse
+import io
 import json
 import subprocess
 import sys
-import io
-import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
