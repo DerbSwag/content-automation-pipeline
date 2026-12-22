@@ -227,7 +227,7 @@ def main():
 
     songs = []
     if args.batch:
-        songs = [l.strip() for l in Path(args.batch).read_text(encoding="utf-8").splitlines() if l.strip()]
+        songs = [line.strip() for line in Path(args.batch).read_text(encoding="utf-8").splitlines() if line.strip()]
     elif args.song:
         songs = [args.song]
     else:
