@@ -10,17 +10,15 @@ Usage:
     python3 content_autostream.py --key YOUR_KEY --visual bg_video.mp4 --music_dir ./music
 """
 
-import os
-import sys
-import glob
-import time
-import random
-import logging
 import argparse
+import logging
+import os
+import random
 import subprocess
-import signal
-from pathlib import Path
+import sys
+import time
 from datetime import datetime
+from pathlib import Path
 
 # ─────────────────────────────────────────────
 # CONFIG (แก้ตรงนี้)

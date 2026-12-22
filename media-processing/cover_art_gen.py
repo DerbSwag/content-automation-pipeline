@@ -16,7 +16,8 @@ Requirements:
 import argparse
 import random
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE_DIR = Path(__file__).parent
 OUTPUT_DIR = BASE_DIR / "output"
@@ -125,7 +126,6 @@ def draw_gradient(img, color1, color2):
 
 def draw_noise(img, intensity=15):
     """Add subtle noise texture."""
-    import struct
     w, h = img.size
     pixels = img.load()
     for y in range(0, h, 2):

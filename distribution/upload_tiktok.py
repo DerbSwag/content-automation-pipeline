@@ -8,15 +8,13 @@ Usage:
     python3 upload_tiktok.py --clip "Deadline_Mode_A_clip.mp4"
 """
 
-import os
-import sys
-import json
 import argparse
+import json
+import sys
 import time
-import webbrowser
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlencode, urlparse, parse_qs
+from urllib.parse import parse_qs, urlencode, urlparse
 
 import requests
 

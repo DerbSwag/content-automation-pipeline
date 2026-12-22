@@ -11,10 +11,10 @@ Usage:
 """
 
 import argparse
+import io
 import json
 import random
 import sys
-import io
 from pathlib import Path
 
 # Fix Windows encoding
@@ -198,20 +198,20 @@ def print_result(data, format_type="text"):
     print(f"{'='*60}")
 
     yt = data["youtube_shorts"]
-    print(f"\n--- YouTube Shorts ---")
+    print("\n--- YouTube Shorts ---")
     print(f"Title: {yt['title']}")
     print(f"Description:\n{yt['description']}")
 
     tt = data["tiktok"]
-    print(f"\n--- TikTok ---")
+    print("\n--- TikTok ---")
     print(f"Caption:\n{tt['caption']}")
 
     ig = data["instagram"]
-    print(f"\n--- Instagram Reels ---")
+    print("\n--- Instagram Reels ---")
     print(f"Caption:\n{ig['caption']}")
 
     dk = data["DistributionPlatform"]
-    print(f"\n--- DistributionPlatform ---")
+    print("\n--- DistributionPlatform ---")
     print(f"Title: {dk['title']} | Artist: {dk['artist']} | Genre: {dk['genre']}")
     print(f"Tags: {', '.join(dk['tags'])}")
 
@@ -227,7 +227,7 @@ def main():
 
     songs = []
     if args.batch:
-        songs = [l.strip() for l in Path(args.batch).read_text(encoding="utf-8").splitlines() if l.strip()]
+        songs = [line.strip() for line in Path(args.batch).read_text(encoding="utf-8").splitlines() if line.strip()]
     elif args.song:
         songs = [args.song]
     else:
